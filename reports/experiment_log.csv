@@ -1,0 +1,23 @@
+model,params,mean_test_score,std_test_score
+logistic_regression,{'logisticregression__C': 0.01},0.7650502658248177,0.02200102959403655
+logistic_regression,{'logisticregression__C': 0.1},0.7660348949276189,0.02152537326241791
+logistic_regression,{'logisticregression__C': 1},0.7659473173147343,0.021456774872267367
+logistic_regression,{'logisticregression__C': 10},0.7659440089852915,0.021366573931471594
+random_forest,"{'min_samples_leaf': 5, 'n_estimators': 200}",0.7620401239888402,0.016679103609723876
+random_forest,"{'min_samples_leaf': 5, 'n_estimators': 400}",0.7628097396627844,0.017474528829755472
+random_forest,"{'min_samples_leaf': 10, 'n_estimators': 200}",0.7663859312825214,0.01801526255340237
+random_forest,"{'min_samples_leaf': 10, 'n_estimators': 400}",0.7667411513125676,0.01839987314257528
+random_forest,"{'min_samples_leaf': 30, 'n_estimators': 200}",0.7679666405497716,0.01941087524382303
+random_forest,"{'min_samples_leaf': 30, 'n_estimators': 400}",0.7678587811116534,0.01962782476279717
+xgboost,"{'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 100}",0.7633459622051524,0.02218310363265181
+xgboost,"{'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 200}",0.7667091420994192,0.021541072737432946
+xgboost,"{'learning_rate': 0.03, 'max_depth': 3, 'n_estimators': 100}",0.7697412044413069,0.01999237823583741
+xgboost,"{'learning_rate': 0.03, 'max_depth': 3, 'n_estimators': 200}",0.7698792775826764,0.018902476919549206
+xgboost,"{'learning_rate': 0.03, 'max_depth': 4, 'n_estimators': 100}",0.7684375486939456,0.01914903184762429
+xgboost,"{'learning_rate': 0.03, 'max_depth': 4, 'n_estimators': 200}",0.7670505804776458,0.01698279659793812
+xgboost,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 100}",0.7673021354699041,0.020610770532582447
+xgboost,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 200}",0.7646127995230345,0.019247208252732725
+xgboost,"{'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}",0.7649461575029891,0.019488615065870966
+xgboost,"{'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}",0.7575482113833438,0.01836743942372436
+xgboost,"{'learning_rate': 0.1, 'max_depth': 4, 'n_estimators': 100}",0.7586153291044846,0.018885205042501654
+xgboost,"{'learning_rate': 0.1, 'max_depth': 4, 'n_estimators': 200}",0.7471100392080151,0.019707471390540857
